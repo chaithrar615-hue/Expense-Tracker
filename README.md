@@ -1,3 +1,6 @@
+# Expense-Tracker
+Full-Stack  Expense-Tracker  using React and Django
+
 # Fullstack Personal Expense & Finance Tracker
 
 A fullstack personal finance web application engineered with **React.js**, **Python / Django REST Framework**, and **PostgreSQL**.
